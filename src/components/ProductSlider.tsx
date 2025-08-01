@@ -70,12 +70,12 @@ const ProductSlider = ({ category, page }: IProductSliderProps) => {
           prevEl: prevRef.current,
           nextEl: nextRef.current,
         }}
-        onInit={(swiper) => {
-          swiper.params.navigation.prevEl = prevRef.current;
-          swiper.params.navigation.nextEl = nextRef.current;
-          swiper.navigation.init();
-          swiper.navigation.update();
-        }}
+          onBeforeInit={(swiper) => {
+            if (swiper.params.navigation && typeof swiper.params.navigation !== "boolean"){
+              swiper.params.navigation.prevEl = prevRef.current!;
+              swiper.params.navigation.nextEl = nextRef.current!;
+            }
+          }}
         breakpoints={{
           640: {
             slidesPerView: 3,
