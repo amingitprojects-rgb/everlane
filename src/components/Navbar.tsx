@@ -22,7 +22,7 @@ function Navbar() {
   const pathname = usePathname();
   const [dropdownOpen, setDropdownOpen] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
-  const dropdownRef = useRef(null);
+  const dropdownRef = useRef<HTMLDivElement>(null);
   const [activeMegaMenu, setActiveMegaMenu] = useState<string | null>(null);
   const [isHovering, setIsHovering] = useState(false);
 
@@ -45,9 +45,11 @@ function Navbar() {
 
   useEffect(() => {
     const handleOutside = (e: MouseEvent) => {
+      const target = e.target as HTMLElement | null;
       if (
         dropdownRef.current &&
-        !dropdownRef.current.contains(e.target as Node)
+        target &&
+        !dropdownRef.current.contains(target)
       ) {
         setDropdownOpen(false);
       }
