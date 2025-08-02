@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 };
 
 async function MenStore() {
-  const result = await fetch("http://localhost:3000/products?gender=men");
+  const result = await fetch("http://localhost:3000/products?gender=men", {cache: "no-store"});
 
   const data = (await result.json()) as IProducts[];
 

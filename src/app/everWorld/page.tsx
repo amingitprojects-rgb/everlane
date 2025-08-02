@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 };
 
 async function EverWorld() {
-  const result = await fetch("http://localhost:3000/everworld");
+  const result = await fetch("http://localhost:3000/everworld", {cache: "no-store"});
   const data = (await result.json()) as IEverworldItem[];
 
   return (
