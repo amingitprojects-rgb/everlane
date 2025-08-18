@@ -191,10 +191,10 @@ function Footer() {
       </div>
 
       <div className="mt-12 text-center text-black">
-        <p className="flex justify-center items-center">
+        <div className="flex justify-center items-center text-center">
           <span>This template is made with</span>
           <span>
-            <div className="flex justify-center items-center">
+            <span className="text-center">
               <i>
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
@@ -204,7 +204,7 @@ function Footer() {
                 >
                   <path
                     fill="#d90f0f"
-                    fill-opacity="0"
+                    fillOpacity="0"
                     d="M12 8c0 0 0 0 0.76 -1c0.88 -1.16 2.18 -2 3.74 -2c2.49 0 4.5 2.01 4.5 4.5c0 0.93 -0.28 1.79 -0.76 2.5c-0.81 1.21 -8.24 9 -8.24 9c0 0 -7.43 -7.79 -8.24 -9c-0.48 -0.71 -0.76 -1.57 -0.76 -2.5c0 -2.49 2.01 -4.5 4.5 -4.5c1.56 0 2.87 0.84 3.74 2c0.76 1 0.76 1 0.76 1Z"
                   >
                     <animate
@@ -218,11 +218,11 @@ function Footer() {
                   <path
                     fill="none"
                     stroke="#d90f0f"
-                    stroke-dasharray="32"
-                    stroke-dashoffset="32"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    stroke-width="2"
+                    strokeDasharray="32"
+                    strokeDashoffset="32"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    strokeWidth="2"
                     d="M12 8c0 0 0 0 -0.76 -1c-0.88 -1.16 -2.18 -2 -3.74 -2c-2.49 0 -4.5 2.01 -4.5 4.5c0 0.93 0.28 1.79 0.76 2.5c0.81 1.21 8.24 9 8.24 9M12 8c0 0 0 0 0.76 -1c0.88 -1.16 2.18 -2 3.74 -2c2.49 0 4.5 2.01 4.5 4.5c0 0.93 -0.28 1.79 -0.76 2.5c-0.81 1.21 -8.24 9 -8.24 9"
                   >
                     <animate
@@ -234,13 +234,16 @@ function Footer() {
                   </path>
                 </svg>
               </i>
-              <p>by</p>
-              <a href="" className="text-blue-500 underline hover:no-underline ml-0.5">
-                Amin Nabizadeh
-              </a>
-            </div>
+            </span>
           </span>
-        </p>
+          <span>by</span>
+          <a
+            href=""
+            className="text-blue-500 underline hover:no-underline ml-0.5"
+          >
+            Amin Nabizadeh
+          </a>
+        </div>
       </div>
     </footer>
   );

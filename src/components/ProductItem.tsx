@@ -1,4 +1,5 @@
 import { IProducts } from "@/types/types";
+import Image from "next/image";
 import React from "react";
 
 function ProductItem({
@@ -11,7 +12,7 @@ function ProductItem({
   return (
     <div className="relative pb-4">
       <div>
-        <img src={image} alt="cloth" />
+        <Image src={image} alt="cloth" />
       </div>
 
       <div className="w-full p-1">
