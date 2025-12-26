@@ -38,29 +38,4 @@ function CartItems({ id }: ICartItems) {
 
 export default CartItems;
 
-  // const [data, setData] = useState({} as IProducts);
-  // const [path, setPath] = useState<string | null>(null);
 
-  // useEffect(() => {
-  //   if (typeof window !== "undefined") {
-  //     const pathName = window.location.pathname;
-  //     const storePath = pathName.includes("men") ? "men-store" : "women-store";
-  //     setPath(storePath);
-  //   }
-  // }, []);
-
-  // useEffect(() => {
-  //   if (!id || !path) return;
-
-  //   const fethData = async () => {
-  //     try {
-  //       const response = await axios.get(`http://localhost:3000/${path}/${id}`);
-  //       setData(response.data);
-  //     } catch (err) {
-  //       console.error("Error fetching product", err);
-  //     }
-  //   };
-  //   fethData();
-  // }, [id, path]);
-
-  // if (!data) return null;
